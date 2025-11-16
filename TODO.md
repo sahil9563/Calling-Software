@@ -1,0 +1,1 @@
+- [x] Fix adminAuthController.js: Remove duplicate register function and add login function for admins.
